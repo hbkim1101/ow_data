@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 08:40:03",
+  "last_updated": "2026-12-11 09:56:22",
   "maps": [
     {
       "value": "all-maps",
@@ -40,6 +40,10 @@
     {
       "value": "watchpoint-gibraltar",
       "title": "감시 기지: 지브롤터"
+    },
+    {
+      "value": "grimsvotn",
+      "title": "그림스뵈튼"
     },
     {
       "value": "dorado",
@@ -137,6 +141,7 @@
     "ilios",
     "route-66",
     "watchpoint-gibraltar",
+    "grimsvotn",
     "dorado",
     "rialto",
     "shambali-monastery",
